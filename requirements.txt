@@ -1,0 +1,9 @@
+torch==2.11.0
+numpy==2.2.6
+pandas==2.3.3
+scipy==1.13.0
+scikit-learn==1.7.2
+scikit-survival==0.25.0
+lifelines==0.30.0
+pycox==0.3.0
+pyyaml==6.0.3

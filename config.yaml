@@ -1,0 +1,27 @@
+seeds: [42, 123, 7, 2024, 99]
+
+common:
+  batch_size: 128
+  epochs: 100
+  patience: 20
+  lr: 1.0e-4
+  weight_decay: 1.0e-5
+  alpha: 0.5
+  rank_scale: 3.0
+  sigma: 0.1
+  dag_lambda: 1.0
+  l1_lambda: 0.01
+  mask_strength: 1.0
+  pool: {}
+  risks: 1
+  class_weights: [1.0, 5.0]
+  horizons: [24.0, 48.0]
+
+datasets:
+  eicu: {tensor: eICU, modalities: {static: 62, dynamic: 31}, mask_strength: 2.0}
+  mimic: {tensor: MIMIC, modalities: {dynamic: 35, static: 36, rad: 768, icd: 500}, pool: {rad: 16, icd: 16},
+          batch_size: 256, dag_lambda: 0.1}
+  mcmed: {tensor: MCMED, modalities: {dynamic: 32, static: 23, rad: 768, icd: 500}, pool: {rad: 32, icd: 32},
+          mask_strength: 0.5, risks: 2, class_weights: [1.0, 5.0, 1.0], horizons: [2.0, 4.0, 6.0, 8.0, 12.0]}
+  hirid: {tensor: HIRID, modalities: {dynamic: 18, static: 17}, rank_scale: 5.0}
+  hirid_circ: {tensor: HIRID, modalities: {dynamic: 18, static: 17}}
