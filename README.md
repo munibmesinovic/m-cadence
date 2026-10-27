@@ -1,5 +1,5 @@
 # M-CADENCE
-Code for M-CADENCE. Model, training and evaluation for 5 datasets × 5 seeds. No checkpoints.
+Code for M-CADENCE. Model, training and evaluation for 5 datasets × 5 seeds. We will be making updates as we prepare the final version so stay tuned!
 ## install
 pip install -r requirements.txt
 ## data
