@@ -5,7 +5,7 @@ pip install -r requirements.txt
 
 Python 3.10 to 3.12.
 ## data
-Preprocessed arrays are assumed at `data/<dataset>/processed_seed<seed>/` as numpy arrays `x_*`, `modality_mask_*`, `durations_*`, `events_*` (train, val, and test) and `cuts_*`. `evaluate.py` also reads `data/<dataset>/processed_seed42` for every seed. Features follow the modality order and sizes in `config.yaml`, and column i of `modality_mask` gates the i-th modality listed there. Preprocessing code isn't included. Datasets aren't redistributed.
+Preprocessed arrays are assumed at `data/<dataset>/processed_seed<seed>/` as numpy arrays `x_*`, `modality_mask_*`, `durations_*`, `events_*` (train, val, and test) and `cuts_*`. `evaluate.py` also reads `data/<dataset>/processed_seed42` for every seed. Features follow the modality order and sizes in `config.yaml`, and column i of `modality_mask` gates the i-th modality listed there. We cannot distribute patient or patient-derived assets.
 ## train
 python train.py --dataset <ds> --seed <seed>
 
